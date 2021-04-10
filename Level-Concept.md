@@ -1,0 +1,3 @@
+**Level Concept:** The theme of vision is a very open prompt which lends itself to lots of different ideas. The one I landed on was a 2d platformer where you can only see the platforms when your eyes are closed. However, you cannot see where your character is when your eyes are closed. The aim is to try and traverse the level when you never have all the information you need at once.
+
+Getting an aesthetic down for this type of game seemed fairly easy; a black and white game with simple shapes would be best suited for clearly displaying the differences between having your eyes opened and closed.
