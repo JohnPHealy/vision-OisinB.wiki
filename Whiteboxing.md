@@ -1,0 +1,3 @@
+**Whiteboxing:** Designing the layout for the game was an easy process, I stuck to a generic left-to-right platformer structure. I also locked the camera in place to help the player mentally map where the platforms are. This required me to split the game into multiple scenes, but I think it worked overall for the game I'm trying to make.
+
+Governing the movement was a challenge. I didn't want the character to be too floaty, or move too fast. But in a game where you can't see where you're landing, making microadjustments to your jump is very important. In the end, I found a middle ground that suits the gameplay I'm going for.
